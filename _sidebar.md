@@ -51,31 +51,31 @@
     * [XSS Mystery](./portswigger/mystery/XSSMystery.md)
     * [XXE Mystery](./portswigger/mystery/XXEMystery.md)
 
-* **Bug Bounty Checklist**
+* **Bug Bounty Checklists**
   * **Reconnaissance**
     * **Program Selection**
-    * [Bug Bounty Program Selection Checklist](./bug-bounty/recon/0-PROGRAM.md)
+    * [Bug Bounty Program Selection](./bug-bounty/recon/0-PROGRAM.md)
     * **Program Reconnaissance**
-    * [Root Domain Discovery Checklist](./bug-bounty/recon/1-DOMAINS.md)
-    * [Subdomain Enumeration Checklist](./bug-bounty/recon/2-SUBDOMAINS.md)
-    * [Parameter Discovery Checklist](./bug-bounty/recon/3-PARAMETERS.md)
-    * [Hidden Parameter Discovery Checklist](./bug-bounty/recon/4-HIDDEN-PARAMETERS.md)
+    * [Root Domain Discovery](./bug-bounty/recon/1-DOMAINS.md)
+    * [Subdomain Enumeration](./bug-bounty/recon/2-SUBDOMAINS.md)
+    * [Parameter Discovery](./bug-bounty/recon/3-PARAMETERS.md)
+    * [Hidden Parameter Discovery](./bug-bounty/recon/4-HIDDEN-PARAMETERS.md)
   * **Attack**
     * **Client Side Attacks**
-    * [Clickjacking Testing Checklist](./bug-bounty/attack/client/CLICKJACKING.md)
+    * [Clickjacking](./bug-bounty/attack/client/CLICKJACKING.md)
     * [CORS Testing Checklist](./bug-bounty/attack/client/CORS.md)
-    * [Client-Side Path Traversal (CSPT) Checklist](./bug-bounty/attack/client/CSPT.md)
-    * [XSS General Checklist](./bug-bounty/attack/client/xss/XSS-GENERAL.md)
-    * [XSS Path Segment Checklist](./bug-bounty/attack/client/xss/XSS-PATH-SEGMENT.md)
-    * [XSS Referer Header Checklist](./bug-bounty/attack/client/xss/XSS-REFERER-HEADER.md)
-    * [CSRF Checklist](./bug-bounty/attack/client/CSRF.md)
-    * [DOM-Based Vulnerabilities Checklist](./bug-bounty/attack/client/DOM.md)
-    * [Open Redirect Checklist](./bug-bounty/attack/client/OPEN-REDIRECT.md)
+    * [Client-Side Path Traversal (CSPT)](./bug-bounty/attack/client/CSPT.md)
+    * [XSS General](./bug-bounty/attack/client/xss/XSS-GENERAL.md)
+    * [XSS Path Segment](./bug-bounty/attack/client/xss/XSS-PATH-SEGMENT.md)
+    * [XSS Referer Header](./bug-bounty/attack/client/xss/XSS-REFERER-HEADER.md)
+    * [CSRF](./bug-bounty/attack/client/CSRF.md)
+    * [DOM-Based Vulnerabilities](./bug-bounty/attack/client/DOM.md)
+    * [Open Redirect](./bug-bounty/attack/client/OPEN-REDIRECT.md)
     * **Server Side Attacks**
-    * [OS Command InjectionChecklist](./bug-bounty/attack/server/COMMAND-INJECTION.md)
-    * [File Upload Vulnerabilities Checklist](./bug-bounty/attack/server/FILE-UPLOAD.md)
-    * [Information Disclosure Checklist](./bug-bounty/attack/server/INFORMATION-DISCLOSURE.md)
-    * [Path Traversal / LFI Checklist](./bug-bounty/attack/server/PATH-TRAVERSAL.md)
+    * [OS Command Injection](./bug-bounty/attack/server/COMMAND-INJECTION.md)
+    * [File Upload Vulnerabilities](./bug-bounty/attack/server/FILE-UPLOAD.md)
+    * [Information Disclosure](./bug-bounty/attack/server/INFORMATION-DISCLOSURE.md)
+    * [Path Traversal / LFI](./bug-bounty/attack/server/PATH-TRAVERSAL.md)
 * **Other**
   * **Web Development**
   * [This Site (Github Pages)](./other/web-dev/GithubPages.md)
