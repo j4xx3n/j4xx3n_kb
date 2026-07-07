@@ -79,3 +79,4 @@
 * **Other**
   * **Web Development**
   * [This Site (Github Pages)](./other/web-dev/GithubPages.md)
+  * [FreshRSS Cybersecuity Feed](./other/web-dev/FreshRSS.md)
