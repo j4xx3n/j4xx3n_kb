@@ -76,6 +76,7 @@
     * [File Upload Vulnerabilities](./bug-bounty/attack/server/FILE-UPLOAD.md)
     * [Information Disclosure](./bug-bounty/attack/server/INFORMATION-DISCLOSURE.md)
     * [Path Traversal / LFI](./bug-bounty/attack/server/PATH-TRAVERSAL.md)
+    * [Server-Side Request Forgery (SSRF)](./bug-bounty/attack/server/SSRF.md)
 * **Other**
   * **Web Development**
   * [This Site (Github Pages)](./other/web-dev/GithubPages.md)
